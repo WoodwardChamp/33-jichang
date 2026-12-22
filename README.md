@@ -111,3 +111,13 @@
 守候网络 · 守候网络机场 · 守候网络套餐 · 守候网络价格 · 守候网络注册 · 守候网络入口 · 守候网络月付 · 守候网络年付 · 机场推荐2026 · 机场套餐对比 · 机场购买指南 · 代理订阅选择 · 机场流量选择 · 机场客户端 · 机场使用限制
 
 </details>
+
+---
+
+## 同账号延伸阅读
+
+按预算、套餐规模和使用场景，可继续对照同账号的三份机场指南：
+
+- [秒连云](https://github.com/WoodwardChamp/miaolianyun-jichang)：查看秒连云套餐与使用边界。
+- [MESL](https://github.com/WoodwardChamp/46-mesl-jichang)：查看 MESL 套餐与线路选择。
+- [三毛机场 2.0](https://github.com/WoodwardChamp/sanmao-jichang)：查看三毛机场 2.0 轻量套餐选择。
